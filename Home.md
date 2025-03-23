@@ -1,1 +1,1 @@
-Welcome to the torcolo wiki!
+Welcome to the torcolo wiki! Here you can find documentation about configuration and usage examples. Please feel free to request further documentation by opening issues with `documentation` label and to contribute as many as you want.
