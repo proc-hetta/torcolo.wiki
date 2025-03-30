@@ -9,11 +9,15 @@ Configuration parameters can be edited via configuration file. The configuration
 Token = changeme
 DbUrl = sqlite:///db.sqlite
 LogLevel = INFO
+DefaultLimit = 100
+# DefaultHealthBar = 10
 ```
 
 * `Token`: the bearer token to be used for authentication. Currently the software only supports bearer token authentication.
 * `DbUrl`: url to be used for database connection. Torcolo should be completely backend agnostic, but currently the only tested backend is [SQLite](https://www.sqlite.org/)
 * `LogLevel`: log verbosity level, as specified in python logging [documentation](https://docs.python.org/3/library/logging.html#logging-levels).
+* `DefaultLimit`: default number of files returned in manifest endpoint response.
+* `DefaultHealthBar`: Default healthbar value, the file will be deleted after the specified number of downloads.
 
 # Security concerns
 
